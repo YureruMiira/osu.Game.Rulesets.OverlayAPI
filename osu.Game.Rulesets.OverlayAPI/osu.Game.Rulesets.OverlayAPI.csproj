@@ -4,7 +4,7 @@
     <OutputType>Library</OutputType>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <PpyOsuGameVersion>2026.1223.1</PpyOsuGameVersion>
+    <PpyOsuGameVersion>2026.1231.0</PpyOsuGameVersion>
     <PpyOsuGameSourceChannel>lazer</PpyOsuGameSourceChannel>
 
     <Product>OverlayAPI</Product>
